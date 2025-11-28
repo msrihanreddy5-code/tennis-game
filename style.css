@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background: #0e0e0e;
+    font-family: Arial, sans-serif;
+}
+
+/* MENU SCREEN */
+#menu {
+    position: absolute;
+    top: 30%;
+    width: 100%;
+    text-align: center;
+    color: white;
+}
+
+#menu h1 {
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+#menu button {
+    padding: 15px 40px;
+    margin: 10px;
+    font-size: 28px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #00b894;
+    color: white;
+}
+
+/* RESTART BUTTON */
+#restartBtn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 22px;
+    padding: 10px 25px;
+    background: #ff4757;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    z-index: 10;
+    display: none;
+}
+
+/* GAME CANVAS */
+#game {
+    display: none;
+    width: 100vw;
+    height: 100vh;
+}
