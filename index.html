@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Table Tennis Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- MENU -->
+<div id="menu">
+    <h1>TABLE TENNIS PRO</h1>
+    <h2>Select Difficulty</h2>
+
+    <button onclick="startGame('easy')">Easy</button>
+    <button onclick="startGame('medium')">Medium</button>
+    <button onclick="startGame('hard')">Hard</button>
+</div>
+
+<!-- RESTART BUTTON -->
+<button id="restartBtn" onclick="restartGame()">Restart</button>
+
+<!-- GAME CANVAS -->
+<canvas id="game"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
